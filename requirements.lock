@@ -1,0 +1,8 @@
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+PyYAML==6.0.2
+mediapipe==0.10.21
+matplotlib==3.9.4
+protobuf==4.25.9
+flatbuffers==25.12.19
+absl-py==2.5.1

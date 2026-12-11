@@ -1,0 +1,32 @@
+camera:
+  host: camera.example.invalid
+  port: 0  # Set your camera's RTSP port locally.
+  path: /Streaming/Channels/101
+  transport: tcp
+  username_env: CCTV_RTSP_USERNAME
+  password_env: CCTV_RTSP_PASSWORD
+video:
+  target_fps: 15
+  max_queue_frames: 2
+  reconnect_initial_seconds: 1
+  reconnect_max_seconds: 15
+ai:
+  model: models/face_detection_yunet_2023mar.onnx
+  person_model: models/person_detection_mediapipe_2023mar.onnx
+  expression_model: models/face_landmarker.task
+  expression_interval_frames: 4
+  score_threshold: 0.75
+  person_score_threshold: 0.70
+  nms_threshold: 0.3
+  top_k: 5000
+  max_targets: 3
+  inference_width: 640
+privacy:
+  fail_closed: true
+  blur_when_no_faces: true
+output:
+  preview_host: 127.0.0.1
+  preview_port: 0  # Let the OS choose an ephemeral local port.
+  audio_enabled: false
+recording:
+  enabled: false

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.mp4
+*.log
+.env
+*.bak-*
+outputs/
+models/*.onnx
+models/*.task
